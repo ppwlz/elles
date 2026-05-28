@@ -1,0 +1,50 @@
+{
+  "name": "elles-backend",
+  "version": "2.1.0",
+  "description": "ELLES Fitness App Backend - Secure API with Auth, Database & HTTPS",
+  "main": "server-v2.js",
+  "scripts": {
+    "start": "node server-v2.js",
+    "dev": "nodemon server-v2.js",
+    "certs": "node scripts/generate-certs.js",
+    "test": "jest --detectOpenHandles",
+    "test:watch": "jest --watch",
+    "db:init": "node scripts/initDb.js"
+  },
+  "keywords": [
+    "fitness",
+    "nutrition",
+    "tracking",
+    "api",
+    "auth",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.10.0",
+    "express-validator": "^7.3.2",
+    "google-auth-library": "^10.6.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^8.0.9",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "sharp": "^0.34.5",
+    "sqlite": "^5.0.1",
+    "sqlite3": "^5.1.6",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^2.0.20",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,38 @@
+# Никогда не коммитьте файлы с секретами!
+.env
+.env.local
+.env.*.local
+
+# Зависимости
+node_modules/
+package-lock.json
+yarn.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Database
+data/
+*.db
+
+# Logs
+logs/
+
+# Certificates (auto-generated)
+certs/
+
+# Server
+server.js

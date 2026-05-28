@@ -1,0 +1,9 @@
+{
+  "appId": "com.elles.app",
+  "appName": "Elles",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "http"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ELLES — Персональный фитнес-трекер",
+  "short_name": "ELLES",
+  "description": "Трекинг калорий, БЖУ, голодание, вода, прогресс",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0E1A",
+  "theme_color": "#00D4FF",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon-192.svg", "type": "image/svg+xml", "sizes": "192x192" },
+    { "src": "/icon-512.svg", "type": "image/svg+xml", "sizes": "512x512" }
+  ]
+}
